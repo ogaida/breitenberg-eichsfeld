@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Brief für die Haushalte in Breitenberg zur Sterrnsingeraktion
+title: Brief für die Haushalte in Breitenberg zur Sternsingeraktion
 toc_name: Kirche
 ---
 
