@@ -13,7 +13,7 @@ toc_name: Kirche
 <a href="images/Infobrief-Sternsingen-2027.pdf" class="image featured"><img src="images/Infobrief-Sternsingen-2027.jpg" alt="" style="border: 1px solid #555"/></a>  
 <hr><br>
 
-<hr>
+Die folgende Info in für unsere Sternsingerkinder: <br>
 
 <a href="images/Infobrief-Sternsingerkinder-2027.pdf" class="image featured"><img src="images/Infobrief-Sternsingerkinder-2027.jpg" alt="" style="border: 1px solid #555"/></a>  
 <hr><br>
