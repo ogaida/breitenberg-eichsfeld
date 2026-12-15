@@ -21,7 +21,7 @@ toc_name: Ortsrat
 <br>
 -->
 
-Am 10. November fand die konstituierende Sitzung des Ortsrates statt. Informationen dazu werden hier in Kürze veröffentlicht.
+Am 10. November fand die konstituierende Sitzung des Ortsrates statt.
 
 <h3>Bürgermeister: Claudio Pizzano</h3>
 
